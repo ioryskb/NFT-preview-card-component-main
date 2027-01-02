@@ -25,14 +25,19 @@ body {
 
     .nft-image {
         position: relative;
+        width: 100%;
+        max-width: 400px;
+        overflow: hidden;
+
+        img {
+            display: block; 
+            width: 88%;
+            margin: 1.2rem auto;
+            height: auto;
+            border-radius: 10px;
+        }
     }
 
-   .nft-image>img {
-    width: 290px;
-    border-radius: 10px;
-    margin: 1.5rem 1.5rem;
-
-    }
 
     .img-overlay {
         cursor: pointer;
@@ -43,8 +48,8 @@ body {
         justify-content: center;
         align-items: center;
         background-color: #00fff744;
-        width: 290px;
-        margin: 1.6rem 1.5rem;
+        width: 88%;
+        margin: 1.2rem auto;
         border-radius: 10px;
         opacity: 0;
 
@@ -54,7 +59,7 @@ body {
         &:hover{
             opacity: 1;
         }
-        .img-overlay>img {
+        img {
         width: 40px;
         }
     }
